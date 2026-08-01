@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES6 Session 7</title>
+  </head>
+  <body>
+    <script>
+      //   function fun1(num) {
+      //     return new Promise((resolve, reject) => {
+      //       if (num % 2 == 0) {
+      //         // Fail
+      //         reject(num + " is an even number");
+      //       } else {
+      //         // Pass
+      //         resolve(num + " is an odd number");
+      //       }
+      //     });
+      //   }
+
+      //   const r1 = fun1(2);
+      //   console.log(r1);
+
+      //   fun1(3)
+      //     .then((res) => {
+      //       console.log(res);
+      //       fun1(5)
+      //         .then((res) => {
+      //           console.log(res);
+      //         })
+      //         .catch((err) => {
+      //           console.error(err);
+      //         });
+      //     })
+      //     .catch((err) => {
+      //       console.error(err);
+      // //     });
+
+      // fun1(5)
+      // .then(res =>{
+      //     console.log(res);
+      //     return fun1(3);
+      // })
+      // .then(res =>{
+      //     console.log(res);
+      //     return fun1(2);
+      // })
+      // .then(res =>{
+      //     console.log(res);
+      // })
+      // .catch(err =>{console.error(err)})
+
+      // Promise methods
+
+    //   let promise1 = new Promise((resolve, reject) => {
+    //     setTimeout(() => {
+    //       const n = Math.ceil(Math.random() * 10);
+    //       if (n <= 5) {
+    //         resolve("Promise 1 resolved");
+    //       } else {
+    //         reject("Promise 1 rejected");
+    //       }
+    //     }, 1000);
+    //   });
+
+    //   let promise2 = Promise.resolve("Promise 2 resolved");
+
+    //   let promise3 = Promise.reject("Promise 3 rejected");
+
+    //   let promise4 = 10;
+
+    //   // Promise.all([promise1, promise2, promise4])
+    //   // .then(res=>{
+    //   //     console.log(res)
+    //   // })
+    //   // .catch(err=>{console.error(err)})
+
+    //   //   Promise.allSettled([promise1, promise2, promise3, promise4])
+    //   //     .then((res) => {
+    //   //       console.log(res);
+    //   //     })
+    //   //     .catch((err) => {
+    //   //       console.error(err);
+    //   //     });
+
+    //   Promise.any([promise1, promise3, promise2, promise4])
+    //     .then((res) => {
+    //       console.log(res);
+    //     })
+    //     .catch((err) => {
+    //       console.error(err);
+    //     });
+
+    //   Promise.race([promise1, promise3, promise2, promise4])
+    //     .then((res) => {
+    //       console.log(res);
+    //     })
+    //     .catch((err) => {
+    //       console.error(err);
+    //     });
+
+      //
+      // [21, "promise Passed"]
+      // "promise Failed"
+
+      let p1 = 21;
+      let p2 = new Promise((resolve, reject) => {
+        const n = Math.ceil(Math.random() * 10);
+        if (n <= 5) {
+          resolve("Promise passed");
+        } else {
+          reject("Promise failed");
+        }
+      });
+
+      Promise.all([p1, p2])
+        .then((res) => {
+          console.log(res);
+        })
+        .catch((err) => {
+          console.error(err);
+        });
+    </script>
+  </body>
+</html>

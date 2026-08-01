@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <div id="output"></div>
+    <p id="para"></p> -->
+     <!-- <h2>Number Pattern</h2>
+    <div id="pattern"></div> -->
+     <!-- <h2>1-2 Alternating Pattern</h2>
+    <div id="pattern"></div> -->
+      <pre id="pattern"></pre>
+
+    <script>
+        // var arr = [5,1,,3,,3,4,5,6,6,6,6];
+
+        // for(var a of arr){
+        //     if(a%2 ==0){
+        //         // break;
+        //         console.log("continue ")
+        //         continue;
+
+
+        //     }
+        //     console.log(a);
+        // }
+
+
+    //     var arr = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16];
+        
+    //      var sum = 0;
+
+    //      for (var i = 0; i < arr.length; i++) {
+    //      if (arr[i] % 2 === 0) {        
+    //      var square = arr[i] * arr[i];  
+    //      sum += square;                
+    //     }
+    // }
+
+    //   console.log(sum);
+
+    //    for (var i = 1; i <= 10; i++) {
+    //     document.getElementById("output").innerHTML += i + "<br>";
+    //   }
+
+
+    //   var r = document.getElementById("para");
+    //   for (var i = 1;i<=5; i++){
+    //     for (var j = 1; j<=5; j++){
+    //         // console.log(i,j);
+    //         r.innerHTML +=i;
+
+    //     }
+    //     r.innerHTML+="<br>"
+    //   }
+
+    //   var r = document.getElementById("p");
+    //   for (var i =1;i<=3;i++){
+    //     for (var j =1;j<=4;j++){
+    //        p.innerHTML +=j;
+
+    //     }
+    //     p.innerHTML +="<br>"
+
+        
+    // //   }
+    //    let patternDiv = document.getElementById('pattern');
+
+    //     for (let i = 1; i <= 5; i++) {
+    //         let line = '';
+    //         for (let j = 1; j <= i; j++) {
+    //             line += j;
+    //         }
+           
+    //         let p = document.createElement('p');
+    //         p.textContent = line;
+    //         patternDiv.appendChild(p);
+
+    //     }
+
+        //  var patternDiv = document.getElementById('pattern');
+
+        //    for (var i = 1; i <= 6; i++) {  
+        //     var line = '';
+        //     for (var j = 1; j <= i; j++) {
+        //         if (j % 2 === 0) {
+        //             line += '2';
+        //         } else {
+        //             line += '1';
+        //         }
+        //     }
+        //     patternDiv.innerHTML += line + '<br>';
+
+             let patternDiv = document.getElementById('pattern');
+              let rows = 5; 
+
+            for (let i = rows; i >= 1; i--) {
+                let line = '';
+            for (let j = 1; j <= i; j++) {
+                line += '*';
+              }
+              patternDiv.textContent += line + '\n';
+           }
+    
+        
+
+       
+
+
+
+
+
+
+
+
+      
+
+      
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

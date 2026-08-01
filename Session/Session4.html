@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Session 4</title>
+    <style>
+      #box {
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        margin: 100px auto;
+      }
+
+      .yellow {
+        background-color: yellow;
+      }
+
+      .red {
+        background-color: red;
+      }
+
+      .box {
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        margin: 100px auto;
+      }
+
+      .circle {
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <h2>DOM - Document Object Model</h2>
+    <ul>
+      <li>Browser creates DOM using HTML</li>
+      <li>Using DOM we can create, update or delete HTML elements</li>
+      <li>Using DOM we can also edit or manipulate styling</li>
+    </ul>
+
+    <div id="box" class="yellow" onclick="fun2()"></div>
+
+    <button onclick="fun1()">Function 1</button> -->
+
+    <!-- <div id="box1" class="box" onclick="fun3()"></div>
+    <button onclick="fun4()">Square</button> -->
+
+    <!-- <p id="para">
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. A, ut? Earum,
+      aperiam. Eligendi maiores id quis aliquam quo quasi voluptatum quisquam
+      explicabo nisi a! Suscipit animi nihil quidem libero est!
+    </p> -->
+
+    <label for="name">Enter your name :</label>
+    <input type="text" id="name" />
+    <button onclick="fun5()">Click</button>
+    <p id="result1">Result :</p>
+
+    <script>
+      function fun5() {
+        // var inp = document.getElementById('name');
+        // var val = inp.value;
+        // console.log(inp)
+        // console.log(val)
+        // var inp = Number(document.getElementById("name").value);
+        var inp = document.getElementById("name").value;
+        console.log(inp);
+        var r1 = document.getElementById("result1");
+        r1.innerHTML = "Result :" + inp;
+      }
+
+
+
+      // innerHTML
+      //   var p = document.getElementById("para");
+      //   console.log(p);
+      //   var text = p.innerHTML;
+      //   console.log(text);
+      //   p.innerHTML = "This is a <b>para</b> made from JS";
+
+      //   var b = document.getElementById("box1");      //global scope
+      //   console.log(b);
+
+      //   function fun3() {
+      //     b.classList.add("circle");
+      //   }
+
+      //   function fun4() {
+      //     b.classList.remove("circle");
+      //   }
+
+      //   var a = document.getElementById("box");
+      //   console.log(a);
+
+      //   //   getAttribute
+      //   var b = a.getAttribute("class");
+      //   console.log(b);
+      //   var aid = a.getAttribute("id");
+      //   console.log(aid);
+
+      //   //   setAttribute
+      //   function fun2() {
+      //     a.setAttribute("class", "red");
+      //   }
+
+      //   //   functions
+      //   console.log("Hello");
+      //   // function name(){
+      //   //     code
+      //   // }
+      //   function fun1() {
+      //     console.log("Hello from funtion 1");
+      //   }
+      //   fun1();
+    </script>
+  </body>
+</html>

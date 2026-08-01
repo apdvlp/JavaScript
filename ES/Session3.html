@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let arr = ["g","y","j","e","a"];
+        // arr.sort();
+        // console.log(arr)
+
+        // let arr = [3,5,1,56,7,22,9];
+        // console.log(arr)
+        // arr.sort()
+        // console.log(arr)
+
+        // arr.sort((a,b)=>a-b)
+        // console.log(arr)
+        // arr.sort((a,b)=>b-a)
+        // console.log(arr)
+
+        // let arr1  = [3,5,1,56,22,4,5,]
+        // let sum = arr1.reduce((s,a)=>{
+        //     console.log(s,a)
+        //     return s+a
+        // }, 0)
+        // console.log(sum)
+
+
+        // Q1
+        // const input = [1, -4, 12, 0, -3, 29, -150];
+
+        //  const sumPositive = input
+        //   .filter(num => num > 0)
+        //  .reduce((sum, num) => sum + num, 0);
+
+        //   console.log(sumPositive); 
+
+
+        //   Q.2
+        //  const input = [12, 46, 50, 32, 64];
+
+        //  const mean = input.reduce((sum, num) => sum + num, 0) / input.length;
+
+        //   const sorted = [...input].sort((a, b) => a - b);
+        //   const mid = Math.floor(sorted.length / 2);
+
+        //   const median = sorted.length % 2 !== 0 ? sorted[mid]: (sorted[mid - 1] + sorted[mid]) / 2;console.log({ mean, median });
+
+
+        
+
+
+
+        // Q.3
+        
+        //    const input = "George Raymond Richard Martin";
+
+        //    const a = input.split(" ").map(word => word[0]).join("");
+        //    console.log(a); 
+
+
+        // Q.4
+
+        //   const people = [
+        //    { name: 'Alice', age: 25 },
+        //    { name: 'Bob', age: 30 },
+        //    { name: 'Charlie', age: 25 },
+        //    { name: 'David', age: 35 },
+        //    { name: 'Eve', age: 30 },
+        //    { name: 'Frank', age: 25 }
+        //  ];
+
+        //  const average =
+        //   people.reduce((sum, person) => sum + person.age, 0) / people.length;
+
+        //   console.log(average);
+
+
+        // Q5
+
+            // const arr = ['apple', 'banana', 'cherry', 'date', 'elderberry', 'fig', 'grape', 'honeydew', 'kiwi', 'lemon'];
+
+            // const sort = arr.sort((a, b) => a.length - b.length);
+
+            //  console.log(sort);
+
+
+
+        // Q.6
+
+
+//         const shoppingCart = [
+//        {
+//         name: 'Product A',
+//         price: 29.99,
+//         quantity: 2,
+//         discount: 0.10 
+//   },
+//       {
+//       name: 'Product B',
+//       price: 19.99,
+//       quantity: 3,
+//       discount: 0.05 
+//   },
+//   {
+//       name: 'Product C',
+//       price: 49.99,
+//       quantity: 1,
+//       discount: 0.00 
+//   }
+// ];
+
+
+//         function Total(cart) {
+//         return cart.reduce((total, item) => {
+//         const itemTotal = item.price * item.quantity;
+//         const discountAmount = itemTotal * item.discount;
+//         const finalPrice = itemTotal - discountAmount;
+
+//           return total + finalPrice;
+//           }, 0);
+//          }
+
+//           const total = Total(shoppingCart);
+//           console.log(total.toFixed(2));
+//    Q.7
+
+    //   const input = "Every developer likes to mix kubernetes and javascript";
+
+    //    function abbreviate(sentence) {
+    //       return sentence.split(" ").map(word => {
+    //      if (word.length < 4) return word;
+    //      return word[0] + (word.length - 2) + word[word.length - 1];
+    //      }).join(" ");
+    //  }
+
+    //   console.log(abbreviate(input));
+
+
+    // Q.8
+
+//     const students = [
+//   { name: "Alice", scores: [90, 85, 92] },
+//   { name: "Bob", scores: [75, 80, 85] },
+//   { name: "Charlie", scores: [90, 95, 85] },
+//   { name: "David", scores: [100, 100, 100] }
+// ];
+
+//    const result = students .map(student => {
+//     const average =student.scores.reduce((sum, score) => sum + score, 0) /
+//       student.scores.length;
+
+//     return {
+//       name: student.name,
+//       average
+//     };
+//      }).filter(student => student.average > 90);
+
+//       console.log(result);
+
+
+    //  Q.9
+
+//     const books = [
+//   { title: 'The Lord of the Rings', author: 'J.R.R. Tolkien', soldQuantities: 100000 },
+//   { title: 'Harry Potter and the Sorcerer\'s Stone', author: 'J.K. Rowling', soldQuantities: 200000 },
+//   { title: 'Pride and Prejudice', author: 'Jane Austen', soldQuantities: 50000 },
+//   { title: 'To Kill a Mockingbird', author: 'Harper Lee', soldQuantities: 80000 },
+//   { title: 'The Hobbit', author: 'J.R.R. Tolkien', soldQuantities: 80000 },
+//   { title: 'The Catcher in the Rye', author: 'J.D. Salinger', soldQuantities: 60000 }
+// ];
+//    const r9 = books.sort((a,b)=>b.soldQuantities-a.soldQuantities)
+//    console.log(r9[0].author)
+
+
+// Q.10
+
+// const students = [
+//   { name: 'Alice', grade: 'A', scores: [95, 92, 98] },
+//   { name: 'Bob', grade: 'B', scores: [85, 88, 82] },
+//   { name: 'Charlie', grade: 'A', scores: [90, 93, 91] },
+//   { name: 'David', grade: 'C', scores: [75, 78, 72] },
+//   { name: 'Eve', grade: 'B', scores: [88, 86, 84] },
+//   { name: 'Frank', grade: 'A', scores: [92, 94, 96] },
+//   { name: 'Grace', grade: 'C', scores: [70, 73, 76] },
+//   { name: 'Henry', grade: 'B', scores: [82, 85, 80] },
+//   { name: 'Iris', grade: 'A', scores: [98, 96, 94] },
+//   { name: 'Jack', grade: 'C', scores: [78, 81, 74] }
+// ];
+
+// const top3 = students
+
+//   .map(student => {
+//     const average =student.scores.reduce((sum, score) => sum + score, 0) /student.scores.length;
+
+//     return {
+//       name: student.name,
+//       grade: student.grade,
+//       average
+//     };
+//   })
+ 
+//   .sort((a, b) => b.average - a.average).slice(0, 3);
+
+//     console.log(top3);
+     
+    //  class student {
+    //     course = "full stack Development";
+    //     Subject = "JS";
+    //     setName = (n)=>{
+    //         console.log(n);
+    //         this.name = n;
+    //     };
+    //     getDetails = ()=>{return{name : this.name,course:this.course}}
+    //  }
+
+    //  const stud1 = new student();
+    //  console.log(stud1);
+    //  stud1.setName("ketan");
+    //  console.log(stud1.getDetails())
+
+
+
+    let students = [
+       {
+         name: "abc",
+         email: "abc@gmail.com",
+         contact: 5598,
+         subject: "js",
+         marks: 20,
+       },
+       {
+         name: "pqr",
+         email: "pqr@gmail.com",
+         contact: 8800,
+         subject: "js",
+         marks: 70,
+       },
+       {
+         name: "xyz",
+         email: "xyz@gmail.com",
+         contact: 8799,
+         subject: "python",
+         marks: 30,
+       },
+       {
+         name: "mno",
+         email: "mno@gmail.com",
+         contact: 5765,
+         subject: "js",
+         marks: 60,
+       },
+       {
+         name: "abc",
+         email: "opq@gmail.com",
+         contact: 8687,
+         subject: "python",
+         marks: 40,
+       },
+     ];
+        // class Students{
+        //     constructor(arr){
+        //         this.arr = arr;
+        //     }
+        //     getName = () => this.arr.map(a=>a.name)
+        // }
+
+        // const studentData = new Students(students)
+        // console.log(studentData)
+
+
+        // console.log(studentData.getName())
+
+        // Q.2
+        //    const contactNumbers = students.map(student => student.contact);
+        //    console.log(contactNumbers);
+
+        // Q.3
+            // const subjects = [...new Set(students.map(student => student.subject))];
+            // console.log(subjects);
+
+            // Q.4
+
+            // const studentData = students.map(({ name, email, contact }) => ({name,email,contact}));console.log(studentData);
+
+            // Q.5
+
+            // const studentByName = students.filter(student => student.name === "abc");
+            // console.log(studentByName);
+
+            // Q.6
+
+            // const studentsAbove50 = students.filter(student => student.marks > 50).map(student => student.name);
+            // console.log(studentsAbove50);
+
+            // Q.7
+
+            // const studentsBySubject = students.filter(student => student.subject === "python");
+            // console.log(studentsBySubject);
+
+            // Q.8
+
+            // const below50 = students.filter(student => student.marks < 50).map(student => ({name: student.name,contact: student.contact}));
+            // console.log(below50);
+
+            // Q.9
+
+            // const totalMarks = students.reduce((sum, student) => sum + student.marks,0);
+            // const classAverage = totalMarks / students.length;
+            // console.log(classAverage);
+
+            // Q.10
+
+            // const aboveAverageStudents = students.filter(student => student.marks > classAverage).map(student => student.name);
+            // console.log(aboveAverageStudents); 
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+      
+     
+        
+
+
+
+
+
+
+
+
+
+
+
+          
+
+
+ 
+
+
+
+    </script>
+</body>
+</html>

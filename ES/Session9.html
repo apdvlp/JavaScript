@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES6 Session 9</title>
+  </head>
+  <body>
+    <script>
+    //   class University {
+    //     constructor(name, contact) {
+    //       this.name = name;
+    //       this.contact = contact;
+    //     }
+
+    //     universityName = "ABC university";
+    //     subjects = ["Mathematics", "Physics", "Chemistry", "English"];
+    //     location = "Mumbai";
+    //     abc = 100
+    //   }
+
+    //   const uni1 = new University('James', 283092829);
+    //   console.log(uni1)
+    //   console.log(uni1.abc)
+
+    //   class College1 extends University {
+    //     constructor(name, contact, email, age) {
+    //       super(name, contact);
+    //       this.age = age;
+    //       this.email = email;
+    //     }
+    //     collegeName = "MNO College";
+    //     abc = 5
+    //   }
+
+    //   const clg1 = new College1("Jim", 938297928729, "jim@mail.com", 18);
+    //   console.log(clg1);
+
+    //   class College2 extends University {
+    //     constructor(name, contact, email, age) {
+    //       super(name, contact);
+    //       this.age = age;
+    //       this.email = email;
+    //     }
+    //     collegeName = "KJ College";
+    //     #str = "skjdklj";
+
+    //   }
+
+    //   const clg2 = new College2("Tom", 938297928729, "tom@mail.com", 18);
+    //   console.log(clg2);
+    //   console.log(clg2.collegeName)
+
+
+
+    // class Account{
+    //     #amount
+    //     constructor(amount){
+    //         this.#amount = amount;
+    //     }
+
+    //     credit(amt){
+    //         this.#amount = this.#amount + amt
+    //     }
+
+    //     debit(amt){
+    //         this.#amount = this.#amount -amt
+    //     }
+
+    //     getBalance(){
+    //         return this.#amount
+    //     }
+    // }
+
+    // const b1 = new Account(2000);
+    // console.log(b1);
+    // b1.credit(3000);
+    // b1.debit(500)
+    // console.log(b1.getBalance());
+
+
+
+    // 4 Principles of OOPs
+    // Encapsulation
+    // Abstraction
+    // Inheritance
+    // Polymorphism
+
+
+    // optional chaining
+    const user ={
+        profile:{
+            name: "John",
+            age: 26
+        }
+    }
+    console.log(user.profile.name);
+    console.log(user.profile.address?.pincode);
+
+    // .foreach
+    let arr = [1,24,5,2,5,5];
+    arr.forEach(a => {
+        console.log(a)
+    })
+
+
+
+
+
+    </script>
+  </body>
+</html>

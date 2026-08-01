@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Session 2</title>
+</head>
+<body>
+    
+
+
+
+    <script>
+//         Destructure the first student object from the students array into separate variables, and collect the rest of the objects into a new array called remainingStudents.
+// // INPUT :
+// const students = [
+//   { name: 'David', age: 22 },
+//   { name: 'Eve', age: 28 },
+//   { name: 'Frank', age: 25 },
+// ];
+
+// let [stud, ...remainingStudents ] = students;
+// console.log(stud)
+// console.log(remainingStudents)
+
+// const products = [
+//   { name: 'Product A', price: 10 },
+//   { name: 'Product B', price: 20 },
+//   { name: 'Product C', price: 30 },
+// ];
+
+// for(var p of products){
+//     let {name : productName, price: productPrice} =p
+//     console.log(productName, productPrice)
+// } 
+
+
+// let a = "Hello";
+// let b = "World";
+
+// let r = a + " " + b + ".";
+// console.log(r)
+
+// // template literals
+// let r1 = `${a}, ${b}.`
+// console.log(r1)
+
+
+// Find the first element greater than 10
+// let arr = [3,5,2,5,2,11,8,5,20];
+// for(let a of arr){
+//     if(a>10){
+//         console.log(a)
+//         break;
+//     }
+// }
+
+// .find
+// let r = arr.find(ele=>{
+//     // console.log(ele)
+//     return ele > 10
+// })
+
+
+// let arr = [30,5,2,5,2,11,8,5,20];
+// let r = arr.find(a => a>10)
+// let r1 = arr.findIndex(a => a>10)
+// console.log(r)
+// console.log(r1)
+
+// let arr = [30,5,2,5,2,11,8,5,20];
+// // let rarr = [];
+// // for(var a of arr){
+// //     if(a%2 == 0){
+// //         rarr.push(a)
+// //     }
+// // }
+// let rarr = arr.filter(a => a%2==1)
+// console.log(rarr)
+
+
+// let arr = ["Hello", "Hello World", "Welcome", "Hi"]
+// let r2 = arr.filter(a => a.length>5);
+// console.log(r2)
+
+let students = [
+  { name: 'Alice', grades: [85, 91, 77] },
+  { name: 'Bob', grades: [75, 81, 67] },
+  { name: 'Charlie', grades: [92, 88, 94] },
+  { name: 'Diana', grades: [81, 87, 73] },
+  { name: 'Emily', grades: [89, 95, 81] },
+];
+
+let r = students.filter(s =>{
+    // console.log(s)
+    let {grades} = s
+    let sum =0;
+    for(var n of grades){
+        sum+=n
+    }
+    // console.log(sum)
+    let average = sum / grades.length;
+    // console.log(average);
+    return average >=80
+})
+console.log(r)
+
+
+
+
+let students1 = [
+  { name: 'Alice', grades: [85, 91, 77] },
+  { name: 'Bob', grades: [75, 81, 67] },
+  { name: 'Charlie', grades: [92, 88, 94] },
+  { name: 'Diana', grades: [81, 87, 73] },
+  { name: 'Emily', grades: [89, 95, 81] },
+];
+
+console.log(students1)
+// let r1 = students1.map(a=>{
+//     console.log(a.name)
+//     return a.name;
+// })
+let r1 = students1.map(a => a.name)
+console.log(r1)
+console.log(students1)
+
+    </script>
+</body>
+</html>

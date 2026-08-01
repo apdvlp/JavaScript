@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        #bar {
+            width: 300px;
+            height: 30px;
+            border: 2px solid black;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        
+        #Fill {
+            height: 100%;
+            width: 0%;
+            background-color: green;
+            transition: width 0.5s;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Progress Bar </h2>
+
+   
+    <div id="bar">
+        <div id="Fill"></div>
+    </div>
+
+    
+    <button onclick="fillBar(10)">10%</button>
+    <button onclick="fillBar(40)">40%</button>
+    <button onclick="fillBar(75)">75%</button>
+    <button onclick="fillBar(100)">100%</button>
+
+     <!-- <h2 id="display">0</h2> -->
+
+<!-- <buttonclick="startTimer()">Start Timer</button>on  -->
+<script>
+    
+//         var fruit = prompt("Enter a fruit to check its price");
+
+// switch (fruit.toLowerCase()) {
+//     case "apple":
+//         console.log("Apple price is Rs: 120");
+//         break;
+
+//     case "cheri":
+//         console.log("Price of cheri is Rs: 50");
+//         break;
+
+//     case "watermelon":
+//         console.log("Price of watermelon is Rs: 60");
+//         break;
+
+//     case "banana":
+//         console.log("Price of banana is Rs: 10");
+//         break;
+
+//     default:
+//         console.log("Fruit is not available");
+//         break;
+// }
+// function startTimer() {
+//         let num = 1;
+
+//         let timer = setInterval(function() {
+//             document.getElementById("display").innerHTML = num;
+//             num++;
+
+//             if (num > 10) {
+//                 clearInterval(timer); 
+//             }
+
+
+//         }, 1000);
+//     }
+ function fillBar(percent) {
+            document.getElementById("Fill").style.width = percent + "%";
+        }
+
+   
+
+
+
+
+
+
+
+    
+    </script>
+    
+</body>
+</html>

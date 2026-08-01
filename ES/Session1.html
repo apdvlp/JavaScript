@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES6 Session 1</title>
+  </head>
+  <body>
+    <p>ECMA Script</p>
+
+    <script>
+      // var
+      // var a = 10;
+      // console.log(a);
+      // a = 20;     //reassignment is possible
+      // console.log(a);
+      // var a = 9;  //redeclaration is possible
+      // console.log(a)
+
+      // // let
+      // let b = 4;
+      // console.log(b);
+      // b = 30;
+      // console.log(b); //reassignment is possible
+      // // let b = 9;      //redeclaration is not possible
+      // // console.log(b);
+
+      // // const
+      // const pi = 3.142;
+      // console.log(pi)
+      // pi = 40;        //reassignment is not possible
+      // console.log(pi);
+      // const pi = 10;      //redeclaration is not possible
+
+      //   var a;
+      //   console.log(a);
+      //   a = 10;
+      //   console.log(a);
+
+      //   let b;
+      //   console.log(b)
+      //   b = 3;
+      //   console.log(b);
+
+      //   const c;
+      //   c = 10;
+      //   console.log(c);
+
+      // Scope
+      // function scope - let, var, const
+      // global scope - let, var, const
+      // block scope - let, const
+      // lexical scope
+
+      // var b = 100;
+      // if(b == 100){
+      //     let flag = "pass"
+      // }
+      // console.log(flag);
+
+      // Input: increment(10)
+      // Output: 11
+
+      // Input: addition(2,3)
+      // Output: 5
+
+      // function addition(a,b){
+      //     return a+b;
+      // }
+
+      // let addition = (a,b)=>{return a+b}
+      // let addition = (a,b) => a+b;
+      // console.log(addition(2,3))
+
+      // let increment = num => num+1;
+      // console.log(increment(4))
+
+      // default parameter
+      // let addition = (a,b= 0,c = 0) => a+b+c;
+      // console.log(addition(3,1));
+      // console.log(addition(3,1,10));
+      // console.log(addition(10))
+
+      // // spread operator
+      // let arr1 = [3,2,4,6,10]
+      // let arr2 = [5,2,2,2,2];
+      // let r = [...arr1, ...arr2];
+      // console.log(r)
+
+      // // rest operator
+      // let fun1 = (a, b, ...c)=>{
+      //     console.log(a, b, c)
+      // }
+      // fun1(1,2,3,4,5,6)
+
+      // Object destructuring
+      let arr = [3, 2, 4, 6, 10];
+      console.log(arr);
+      // let a = arr[0];
+      // let b = arr[1];
+      // let c = arr[2]
+              let [a,, b, c, d] = arr;
+          console.log(a);
+      console.log(b);
+      console.log(c);
+      console.log(d);
+
+
+        let student = {
+            name: "Jim",
+            email: "jim@mail.com",
+            age: 20,
+            phone: 92878923726
+        }
+        // let name = student.name;
+        // let contact = student.phone
+        let {name, email, age, phone : contact, address ="NA"} = student
+        console.log(name, email, age, contact)
+        console.log(address)
+
+
+
+    </script>
+  </body>
+</html>

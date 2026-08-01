@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES6 Session 8</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .box {
+        width: 300px;
+        height: 300px;
+        border: 1px solid black;
+        margin: 50px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- <div class="box"></div>
+    <button onclick="fun3()">Click</button> -->
+
+    <script>
+    //   function fun2(color, delay) {
+    //     return new Promise((resolve, reject) => {
+    //       let b = document.querySelector(".box");
+    //       setTimeout(() => {
+    //         b.style.background = color;
+    //         resolve();
+    //       }, delay);
+    //     });
+    //   }
+
+    //   async function fun3() {
+    //     console.log("Pink start");
+    //     await fun2("pink", 3000);
+    //     console.log("red start");
+    //     await fun2("red", 1000);
+    //     console.log("lightblue start");
+    //     await fun2("lightblue", 2000);
+    //   }
+
+      // function fun1(abc){
+      //     return new Promise((resolve, reject)=>{
+      //         if(typeof(abc) == "string"){
+      //             resolve("Passed")
+      //         }else{
+      //             reject("Fail")
+      //         }
+      //     })
+      // }
+
+      // async function  fun1(abc) {
+      //     if(typeof abc == "string"){
+      //         return "Passed"
+      //     }else{
+      //         throw new Error("Fail")
+      //     }
+      // }
+
+      // // console.log(fun1())
+      // fun1(98)
+      // .then(r => {
+      //     console.log(r)
+      // }).catch(e =>{
+      //     console.error(e)
+      // })
+
+
+
+      fetch("https://dummyjson.com/recipes")
+      .then(response =>{
+        console.log(response);
+        if(response.ok == true){
+            return response.json()
+        }
+      })
+      .then(data =>{
+        console.log(data.recipes)
+      })
+      .catch(error=>{
+        console.error(error)
+      })
+      
+
+
+
+
+
+
+    </script>
+  </body>
+</html>

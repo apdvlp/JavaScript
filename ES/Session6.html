@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ES6 Session 6</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .main{
+            padding: 70px  ;
+        }
+
+        .box{
+            width: 350px;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .box h3{
+            font-size: 25px;
+        }
+
+        .iconbox{
+            margin: 13px 0;
+        }
+
+        .iconbox span{
+            margin: 0 5px;
+            display: inline-block;
+        }
+
+        .parent{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+        <div class="parent">
+            <!-- <div class="box">
+                <h3>His mother had always taught him</h3>
+                <div class="iconbox">
+                    <span><i class="fa fa-eye"></i> 305</span>
+                    <span><i class="fa fa-thumbs-o-up"></i> 192</span>
+
+                    <span><i class="fa fa-thumbs-o-down"></i>  25  </span>
+                </div>
+                <p>His mother had always taught him not to ever think of himself as better than others. He'd tried to live by this motto. He never looked down on those who were less fortunate or who had less money than him. But the stupidity of the group of people he was talking to made him change his mind.</p>
+            </div> -->
+ 
+        </div>
+    </div>
+    <script>
+      // AJAX - Asynchrous JavaScript and XML
+
+      // Synchrounous JS
+      // console.log("First")
+      // console.log("Second")
+      // console.log(a);
+      // console.log("Third")
+
+      // Asynchrounous JS
+      // console.log("First");
+      // setTimeout(()=>{console.log("Second")}, 0);
+      // console.log("Third");
+
+      // Event Loop in JS
+
+      // Dynamic
+
+      // API - Application Programming Interface
+      // JSON - JavaScript Object Notation
+
+      //
+      // GET
+      // POST
+      // PUT / PATCH
+      // DELETE
+
+      function fun1() {
+        let x = new XMLHttpRequest();
+        x.onload = () => {
+            // console.log(x);
+          let main = document.querySelector(".main");
+          if (x.readyState == 4 && x.status == 200) {
+            // console.log(x.responseText);
+            const data = JSON.parse(x.responseText);
+            console.log(data);
+            const {posts} = data;
+            console.log(posts)
+            template(posts)
+            
+          } else {
+            main.innerHTML = `<h1>404</h1>
+        <h2>Something went wrong...</h2>`;
+          }
+        };
+        x.open(
+          "GET",
+          "https://dummyjson.com/posts?limit=200",
+          true
+        );
+        x.send();
+      }
+
+      fun1();
+
+
+      function template(arr){
+        let parent = document.querySelector(".parent")
+        for(var post of arr){
+            console.log(post);
+            let box = document.createElement("div");
+            box.classList.add("box");
+
+            box.innerHTML = `<h3>${post.title}</h3>
+                <div class="iconbox">
+                    <span><i class="fa fa-eye"></i> ${post.views}</span>
+                    <span><i class="fa fa-thumbs-o-up"></i> ${post.reactions.likes}</span>
+
+                    <span><i class="fa fa-thumbs-o-down"></i>  ${post.reactions.dislikes}  </span>
+                </div>
+                <p>${post.body}</p>`
+
+            parent.append(box)
+        }
+      }
+
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Session 16</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      header ul {
+        display: flex;
+        list-style-type: none;
+      }
+
+      header ul a {
+        padding: 10px 20px;
+        text-decoration: none;
+        font-size: 20px;
+        color: black;
+      }
+
+      header {
+        padding: 10px 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        transition: all 0.3s;
+      }
+
+      .mobile {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .mobile i {
+        display: none;
+      }
+
+      @media screen and (max-width: 700px) {
+        header {
+          padding: 10px 20px;
+          display: block;
+        }
+
+        header ul {
+          flex-direction: column;
+          text-align: center;
+          display: none;
+        }
+
+        .active {
+          display: block;
+        }
+
+        .mobile i {
+          display: block;
+        }
+      }
+
+      section {
+        width: 100%;
+        height: 100vh;
+        padding: 100px;
+      }
+
+      .color {
+        background-color: black;
+        color: white;
+      }
+
+      .color ul a {
+        color: white;
+      }
+
+      .btn {
+        background-color: black;
+        color: white;
+        border: 2px solid black;
+        border-radius: 50px;
+        padding: 10px 20px;
+        font-size: 20px;
+        transition: all 0.3s;
+      }
+
+      .btn:hover {
+        background-color: transparent;
+        color: black;
+      }
+
+      .box {
+        border: 1px solid black;
+        padding: 10px;
+        margin: 10px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="head">
+      <div class="mobile">
+        <h1>LOGO</h1>
+        <i class="fa fa-bars" onclick="handleClick()"></i>
+      </div>
+      <ul id="list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </header>
+    <section style="background-color: lightblue">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <p class="para">
+        class Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      </p>
+      <p id="p1">id Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      <p class="para">
+        class Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      </p>
+    </section>
+
+    <section style="background-color: lightcoral">
+      <button class="btn" onclick="createBox()">Click to add</button>
+      <div class="parent">
+        <!-- <div class="box">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit!
+        </div> -->
+      </div>
+    </section>
+    <section style="background-color: lightcyan"></section>
+    <section style="background-color: lightgoldenrodyellow"></section>
+
+    <script>
+      function createBox() {
+        var p = document.querySelector(".parent");
+        // console.log(p);
+
+        // 1. Create Element
+        var b = document.createElement("div");
+        // console.log(b)
+
+        // 2. Add details
+        b.classList.add("box");
+        b.innerHTML =
+          "Lorem ipsum dolor sit amet consectetur adipisicing elit!";
+        // console.log(b);
+
+        var btn = document.createElement("button");
+        btn.classList.add("btn");
+        btn.innerHTML = "Click";
+        btn.addEventListener("click", fun1);
+        // btn.removeEventListener("click", fun1)
+        b.append(btn);
+
+        // 3.Finally add to HTML
+        p.append(b);
+      }
+
+      function fun1() {
+        alert("Function is running");
+      }
+
+      // var a = document.getElementById("p1");
+      var a = document.querySelector("#p1");
+      console.log(a);
+
+      var b = document.querySelectorAll(".para");
+      console.log(b);
+
+      function handleClick() {
+        var ul = document.getElementById("list");
+        ul.classList.toggle("active");
+      }
+
+      window.onscroll = function () {
+        var a = document.documentElement.scrollTop;
+        var h = document.getElementById("head");
+        // console.log(a);
+        if (a >= 300) {
+          h.classList.add("color");
+        } else {
+          h.classList.remove("color");
+        }
+      };
+    </script>
+  </body>
+</html>

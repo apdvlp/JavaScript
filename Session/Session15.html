@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Session 15</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+      }
+
+      #modal {
+        background-color: rgba(0, 0, 0, 0.185);
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+        display: none;
+      }
+
+      .modal-body {
+        width: 600px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        position: relative;
+      }
+
+      .close-btn {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background-color: transparent;
+        border: 0;
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      .modal-body h2 {
+        margin-bottom: 10px;
+      }
+
+      .btn{
+        font-size: 25px;
+        padding: 10px 20px;
+        border-radius: 50px;
+        background-color: black;
+        color: white;
+        border: 2px solid black;
+        /* margin: 30px; */
+      }
+
+      .btn:hover{
+        background-color: transparent;
+        color: black;
+      }
+      /*  */
+
+      .navtab{
+        margin: 40px;
+        font-size: 20px;
+      }
+      .navtab .btn{
+        margin: 0px 10px 20px;
+      }
+
+      .tabs{
+        border: 1px solid black;
+        padding: 10px;
+        display: none;
+      }
+
+      .active{
+        display: block;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div id="modal">
+      <div class="modal-body">
+        <button class="close-btn" onclick="closeModal()">X</button>
+        <h2>Heading</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
+          qui voluptatum nam officiis ipsam architecto harum sunt accusamus,
+          dolorem inventore voluptate dolores animi possimus in dolorum
+          laudantium officia distinctio eligendi?
+        </p>
+      </div>
+    </div>
+
+    <button class="btn" onclick="openModal()">Click Here</button>
+
+
+    <div class="navtab">
+        <div>
+        <button onclick="fun1('all')" class="btn">All</button>
+        <button onclick="fun1('str')" class="btn">Stratergy</button>
+        <button onclick="fun1('fin')" class="btn">Finance</button>
+        <button onclick="fun1('ope')" class="btn">Operations</button>
+        <button onclick="fun1('tec')" class="btn">Technology</button>
+    </div>
+
+    <div>
+        <div id="all" class="tabs active">All images here</div>
+        <div id="str" class="tabs ">Stratergy images here</div>
+        <div id="fin" class="tabs">Finanace images here</div>
+        <div id="ope" class="tabs ">Operations images here</div>
+        <div id="tec" class="tabs">Technology images here</div>
+    </div>
+    </div>
+
+    <script>
+
+        function fun1(id){
+            var tab = document.getElementById(id);
+            var active = document.getElementsByClassName('active');
+            console.log(active)
+            for(var a of active){
+                a.classList.remove('active')
+            }
+            tab.classList.add('active')
+        }
+
+
+
+
+      var modal = document.getElementById("modal");
+
+      function closeModal() {
+        modal.style.display = "none";
+      }
+
+      function openModal() {
+        modal.style.display = "flex";
+      }
+    </script>
+  </body>
+</html>

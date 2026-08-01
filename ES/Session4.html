@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         const maindata = [
+//   {
+//     "title":"Oranges",
+//     "price":50,
+//     "status":"out of stock",
+//     "soldQuantity":"1000",
+//     "category":"Fresh Produce",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"White bread",
+//     "price":100,
+//     "status":"available",
+//     "soldQuantity":"250",
+//     "category":"Bread",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Crackers",
+//     "price":50,
+//     "status":"available",
+//     "soldQuantity":"150",
+//     "category":"Snacks",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Eggs",
+//     "price":200,
+//     "status":"out of stock",
+//     "soldQuantity":"500",
+//     "category":"Meat/Protein",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Potatoes",
+//     "price":250,
+//     "status":"out of stock",
+//     "soldQuantity":"2000",
+//     "category":"Fresh Produce",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Sugar",
+//     "price":350,
+//     "status":"available",
+//     "soldQuantity":"1800",
+//     "category":"Baking goods",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Cinnamon",
+//     "price":250,
+//     "status":"available",
+//     "soldQuantity":"2000",
+//     "category":"Condiments/spices",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Tomatoes",
+//     "price":50,
+//     "status":"Coming Soon",
+//     "soldQuantity":"0",
+//     "category":"Fresh Produce",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   },
+//   {
+//     "title":"Coconut Oil",
+//     "price":200,
+//     "status":"Coming Soon",
+//     "soldQuantity":"0",
+//     "category":"Oils",
+//     "description":"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque, ipsam?",
+//   }
+// ];
+
+//Q. 1
+// const availableItems = maindata.filter(item => item.status === "available");
+// console.log("1. Total available items name:");
+// console.log(availableItems.map(item => item.title));
+
+
+//Q. 2
+// console.log("\n2. Total available items amount:", availableItems.length);
+
+
+//Q. 3
+// const outOfStockItems = maindata.filter(item => item.status === "out of stock");
+// console.log("\n3. Items which are out of stock:");
+// console.log(outOfStockItems.map(item => item.title));
+
+
+//Q. 4. 
+// console.log("\n4. All items (including out of stock):");
+// console.log(maindata.map(item => item.title));
+
+
+//Q. 5
+// function getItemByName(name) {
+//   return maindata.find(item => item.title.toLowerCase() === name.toLowerCase());
+// }
+// console.log("\n5. Particular item detail by their name (example 'White bread'):");
+// console.log(getItemByName("White bread"));
+
+
+// Q.6  
+// const totalSold = maindata.reduce((sum, item) => sum + parseInt(item.soldQuantity), 0);
+// console.log("\n6. Total item sold:", totalSold);
+
+
+// Q. 7
+// const itemsAbove100 = maindata.filter(item => item.price > 100);
+// console.log("\n7. Item rate greater than 100 rupees:");
+// console.log(itemsAbove100.map(item => ({ name: item.title, price: item.price })));
+
+
+// Q.8. 
+// const itemsBelow100 = maindata.filter(item => item.price < 100);
+// console.log("\n8. Item rate lesser than 100 rupees:");
+// console.log(itemsBelow100.map(item => ({ name: item.title, price: item.price })));
+// Q.9
+// const itemsByCategory = maindata.reduce((acc, item) => {
+//   if (!acc[item.category]) {
+//     acc[item.category] = [];
+//   }
+//   acc[item.category].push(item.title);
+//   return acc;
+// }, {});
+
+// console.log("\n9. Item according to their type (category):");
+// for (const category in itemsByCategory) {
+//   console.log(`${category}: ${itemsByCategory[category].join(", ")}`);
+// }
+
+//     a = 100;
+//     console.log("a");
+//     var a;
+
+
+// function fun1 (){
+//     console.log("Function 1 is executed");
+// }
+
+// function fun2(abc){
+//     console.log(abc);
+//     abc();
+// }
+
+
+// localStorage.setItem("token","iyjgjkhb");
+// let data = localStorage.getItem("token")
+
+// sessionStorage.setItem("key","value")
+  
+
+console.log("Start");
+try{
+    // b = 20;
+    // console.log(b);
+    // let b;
+    throw new Error("Something went wrong")
+}catch (err){
+    console.error(err);
+}
+console.log("End");
+
+    
+
+
+
+
+
+    </script>
+
+</body>
+</html>

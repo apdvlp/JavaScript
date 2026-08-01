@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Session 5</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      body {
+        padding-top: 100px;
+      }
+      input {
+        font-size: 20px;
+        padding: 3px;
+      }
+
+      button {
+        padding: 3px 10px;
+        font-size: 20px;
+        border-radius: 3px;
+        background-color: black;
+        color: white;
+        border: 2px solid black;
+      }
+
+      button:hover {
+        background-color: transparent;
+        color: black;
+      }
+
+      p {
+        font-size: 20px;
+        padding-top: 3px;
+      }
+
+      .box {
+        border: 1px solid black;
+        border-radius: 3px;
+        padding: 20px;
+        margin: 20px 50px;
+      }
+
+      h2 {
+        margin: 0 50px;
+      }
+
+      h3 li {
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>If else Statement Problems</h2>
+
+    <div class="box">
+      <h3>EXERCISE 1 : Check whether the number is even or odd</h3>
+      <input type="number" placeholder="Enter a number" id="h1" />
+      <button onclick="fun1()">OK</button>
+      <p id="result"></p>
+
+      <script>
+        function fun1() {
+          var n = Number(document.getElementById("h1").value);
+          var r = document.getElementById("result");
+
+          if (n % 2 === 0) {
+            r.innerHTML = n + "is an even Number";
+          } else {
+            r.innerHTML = n + "is an odd Number";
+          }
+        }
+      </script>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 2 : Check if a given number is positive, negative, or zero.
+      </h3>
+      <input type="number" id="inp2" placeholder="enter any number" />
+      <button onclick="fun2()">click</button>
+      <p id="result"></p>
+    </div>
+    <script>
+      function fun2() {
+        var n = Number(document.getElementById("inp2").value);
+        var r = document.getElementById("result");
+
+        if (n > 0) {
+          r.innerHTML = n + "positive number";
+        } else if (n < 0) {
+          r.innerHTML = n + "negative number";
+        } else {
+          r.innerHTML = n + "zero number";
+        }
+      }
+    </script>
+
+    <div class="box">
+      <h3>EXERCISE 3 : Check whether input is a number or not</h3>
+    </div>
+
+    <div class="box">
+      <h3>EXERCISE 4 : Find the smallest of the 2 numbers</h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 5 : Check if a given number is divisible by both 3 and 5.
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>EXERCISE 6 : Find the largest of the 2 numbers</h3>
+    </div>
+    <div class="box">
+      <h3>EXERCISE 7 : Check if a given string contains “a”.</h3>
+    </div>
+    <div class="box">
+      <h3>
+        EXERCISE 8 : Determine the sign of the product of three numbers.
+        (Positive, Negative or Zero)
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>EXERCISE 9 : Find the largest of the 3 numbers</h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 10 : Check if a triangle is equilateral, scalene, or isosceles
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>EXERCISE 11 : Check if a year is a leap year or not</h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 12 : Determine the discount based on the purchase amount.
+        <li>Discountof 10% for amount between Rs100 to Rs500</li>
+        <li>Discount of 15% for amount between Rs 501 to Rs 1000</li>
+        <li>Discount of 20% for amount between Rs 1001 toRs 3000</li>
+        <li>Discount of 25% for amount greater than Rs 3000</li>
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 13 : Determine the type of angle based on its measure
+        <li>Acute angle : angle in range of 0 to 90</li>
+        <li>Right Angle : angle equal to 90</li>
+        <li>Obtuse Angle : angle in range of 90 to 180</li>
+        <li>Straight Angle : angle equal to 180</li>
+        <li>Reflex Angle : angle in range of 180 to 360</li>
+        <li>Complete Angle: angle equal to 360</li>
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 14 :Grade Finder Create a function to calculate the grade of
+        the students ( get student name and marks from the user)
+        <li>“S grade” if marks is between 90 and 100</li>
+        <li>“A grade” if marks is between 80 and 90</li>
+        <li>“B grade” if marks is between 70 and 80</li>
+        <li>“C grade” if marks is between 60 and 70</li>
+        <li>“D grade” if marks is between 50 and 60</li>
+        <li>“E grade” if marks is between 40 and 50</li>
+        <li>“F grade” if marks is between 0 and 40</li>
+        <li>Else display invalid marks</li>
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 15 : Find number of days in a given month and year
+        <li>If month is outside the range of 1 and 12 print “Invalid month”</li>
+        <li>If month is equal to 2 i.e, February print “29 days ”</li>
+        <li>if it is leap year else print “28 days”</li>
+        <li>Else if month is equal to 4, 6, 9, 11 print “30 days”</li>
+        <li>Else print “31 days”</li>
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 16: BMI Calculator Bmi = weight(kg) / (height(m))2 BMI
+        Categories: Underweight = &lt;18.5 Normal weight = 18.5-24.9 Overweight
+        = 25- 29.9 Obesity = BMI of 30 or greater
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>EXERCISE 17: Check if a given number is a perfect square.</h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 18: Write a program that asks the user to enter a length in
+        centimeters. If the user enters a negative length, the program should
+        tell that the entry is invalid. Otherwise, the program should convert
+        the length to inches and print out the result. (1 inch = 2.54 cm)
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 19: Ask the user to enter a temperature in celsius. The program
+        should print a message based on the temperature
+        <li>
+          If the temperature is less than -273.15, print that the temperature is
+          invalid because it is below absolute zero.
+        </li>
+        <li>
+          If it is exactly -273.15, print that the temperature is absolute 0.
+        </li>
+        <li>
+          If the temperature is between -273.15 and 0, print that the
+          temperature is below freezing.
+        </li>
+        <li>
+          If it is 0, print that the temperature is at the freezing point.
+        </li>
+        <li>
+          If it is between 0 and 100, print that the temperature is in the
+          normal range.
+        </li>
+        <li>
+          If it is 100, print that the temperature is at the boiling point.
+        </li>
+        <li>
+          If it is above 100, print that the temperature is above the boiling
+          point.
+        </li>
+      </h3>
+    </div>
+
+    <div class="box">
+      <h3>
+        EXERCISE 20: You are creating a program to calculate income tax based on
+        annual income. Write a JavaScript function called calculateIncomeTax
+        that takes the annual income as an argument and returns the amount of
+        income tax owed based on the following tax brackets:
+        <li>Income up to $10,000: 5% tax rate</li>
+        <li>Income from $10,001 to $50,000: 10% tax rate</li>
+        <li>Income above $50,000: 20% tax rate</li>
+        Use if...else statements to implement this logic.
+      </h3>
+    </div>
+
+    <script>
+      function fun1(){
+          var n = Number(document.getElementById("inp1").value);
+          var r = document.getElementById("res1");
+          // var result = n%3==0 ? "divisible by 3": "not divisible by 3"
+          // r.innerHTML = n + " is " + result
+          if(n%3 == 0){
+              r.innerHTML = n + " is divisible by 3"
+          }else{
+              r.innerHTML = n + " is not divisible by 3"
+          }
+      }
+      
+
+        function fun1() {
+          var n = Number(document.getElementById("inp1").value);
+          var r = document.getElementById("res1");
+          if (n < 100) {
+            r.innerHTML = n + " is less than 100";
+          } else if (n == 100) {
+            r.innerHTML = n + " is equal to 100";
+          } else {
+            r.innerHTML = n + " is greater than 100";
+          }
+        }
+
+    //   if(condition){
+    //       //if condition is true
+    //   }else{
+    //       //if condition is false
+    //   }
+
+      var num = 20;
+      if(num%2 == 0){
+          console.log(num + " is an even number");
+      }else{
+          console.log(num + " is an odd number");
+      }
+    </script>
+  </body>
+</html>
+
